@@ -18,7 +18,6 @@ I'm a B.Tech Computer Science and Engineering student passionate about Data Scie
 - **Database:** Basic SQL
 - **Tools:** Jupyter Notebook, VS Code, Git, GitHub
 - **Web Development:** Flask, HTML, CSS
-https://github.com/khutemateayush-code
 ## Connect With Me
 
 - **GitHub:** [khutemateayush-code ]([https://github.com/khutemateayush-code])
