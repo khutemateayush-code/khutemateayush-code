@@ -20,7 +20,7 @@ I'm a B.Tech Computer Science and Engineering student passionate about Data Scie
 - **Web Development:** Flask, HTML, CSS
 ## Connect With Me
 
-- **GitHub:** [khutemateayush-code ]([https://github.com/khutemateayush-code])
+- **GitHub:** [khutemateayush-code ]((https://github.com/khutemateayush-code))
 - **LinkedIn:** [Ayush Khutemate](www.linkedin.com/in/ayush-khutemate-ab8952434)
 
 ---
