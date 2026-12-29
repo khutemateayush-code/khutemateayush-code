@@ -21,7 +21,7 @@ I'm a B.Tech Computer Science and Engineering student passionate about Data Scie
 https://github.com/khutemateayush-code
 ## Connect With Me
 
-- **GitHub:** [ayushkhutemate-afk]((https://github.com/khutemateayush-code))
+- **GitHub:** [khutemateayush-code ]((https://github.com/khutemateayush-code))
 - **LinkedIn:** [Ayush Khutemate](www.linkedin.com/in/ayush-khutemate-ab8952434)
 
 ---
